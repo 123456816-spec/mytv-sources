@@ -1,0 +1,15 @@
+# mytv-sources
+
+合并后的中文直播源播放列表，供电视端播放器（如柠檬TV）作为「自定义直播源」订阅。
+
+- `mytv_sources.m3u`：449 个频道 / 799 条线路，分组为 央视 / 卫视 / 地方 / 影视 / 港澳台 / 其他
+- 数据来自公开 IPTV 列表（suxuang/myIPTV、YanG-1989/m3u、vbskycn/iptv、Kimentanm/aptv、Guovin/iptv-api、iptv-org），按 myTV 的频道表过滤合并，每个频道最多保留 3 条线路
+- 线路为第三方公开地址，可能随时失效，失效后重新生成即可
+
+订阅地址（国内建议加 GitHub 加速前缀）：
+
+```
+https://ghproxy.net/https://raw.githubusercontent.com/123456816-spec/mytv-sources/main/mytv_sources.m3u
+```
+
+仅供个人学习使用，直播内容与商标权利归原权利人所有。
